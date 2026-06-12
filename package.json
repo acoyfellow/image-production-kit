@@ -1,0 +1,32 @@
+{
+  "name": "image-production-kit",
+  "version": "0.1.0",
+  "description": "Small, deterministic tools for producing high-resolution web image variants and image lightrooms.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "bin": {
+    "image-upscale": "./bin/image-upscale.mjs"
+  },
+  "scripts": {
+    "upscale": "node ./bin/image-upscale.mjs",
+    "check": "node --check ./bin/image-upscale.mjs && node --check ./src/upscale.mjs && node ./scripts/check-svelte.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "svelte": "^5.45.6"
+  }
+}
