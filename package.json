@@ -14,7 +14,7 @@
     "test": "node --test"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=20.9"
   },
   "files": [
     "bin/",
@@ -24,7 +24,7 @@
     "LICENSE"
   ],
   "dependencies": {
-    "sharp": "^0.34.5"
+    "sharp": "^0.35.1"
   },
   "devDependencies": {
     "svelte": "^5.45.6"
